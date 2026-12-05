@@ -1,0 +1,96 @@
+{
+  "custom": {
+    "url": "https://chatgpt.com",
+    "defaultCooldownMin": 60,
+    "settleMs": 900,
+    "pollIntervalMs": 150,
+    "responseTimeoutMs": 120000,
+    "models": [
+      { "id": "default-large", "uiLabel": "", "contextTokens": 128000 },
+      { "id": "default-small", "uiLabel": "", "contextTokens": 32000 }
+    ],
+    "selectors": {
+      "input": [
+        "#mobile-composer-prompt",
+        "#prompt-textarea",
+        "textarea[data-testid='prompt-textarea']",
+        "textarea[aria-label*='Chat' i]",
+        "div[contenteditable='true'][role='textbox']",
+        "div[contenteditable='true'][id*='prompt']",
+        "textarea[placeholder]",
+        "div[contenteditable='true']",
+        "textarea"
+      ],
+      "submitButton": [
+        "button[data-testid='send-button']",
+        "button[aria-label*='Send' i]",
+        "button[aria-label*='Kirim' i]",
+        "button[type='submit']"
+      ],
+      "stopButton": [
+        "button[data-testid='stop-button']",
+        "button[aria-label*='Stop' i]",
+        "button[aria-label*='Hentikan' i]"
+      ],
+      "assistantMessage": [
+        "[data-assistant-markdown-root]",
+        "[data-assistant-markdown]",
+        "[data-message-role='assistant']",
+        "[data-message-author-role='assistant']",
+        "[data-testid*='assistant']",
+        ".markdown",
+        "article:last-of-type"
+      ],
+      "newChatButton": [
+        "a[data-testid='create-new-chat-button']",
+        "button[data-testid='create-new-chat-button']",
+        "a[aria-label*='New chat' i]",
+        "button[aria-label*='New chat' i]",
+        "button[aria-label*='Chat baru' i]"
+      ],
+      "modelPickerButton": [
+        "button[data-testid='model-switcher-dropdown-button']",
+        "button[aria-label*='Model' i]"
+      ],
+      "modelOptionTemplate": [
+        "[role='menuitem']:has-text('{{label}}')",
+        "[role='option']:has-text('{{label}}')",
+        "button:has-text('{{label}}')"
+      ],
+      "loggedInIndicator": [
+        "#prompt-textarea",
+        "div[contenteditable='true']",
+        "textarea"
+      ],
+      "loginFormIndicator": [
+        "input[type='password']",
+        "button[data-testid='login-button']",
+        "a[href*='/auth/login']"
+      ],
+      "captchaIndicator": [
+        "iframe[src*='challenges.cloudflare.com']",
+        "iframe[src*='turnstile']",
+        "iframe[src*='recaptcha']",
+        "#cf-challenge-running",
+        ".cf-turnstile"
+      ],
+      "limitBanner": [
+        "[role='alert']",
+        "[data-testid*='limit']",
+        "[data-testid*='upsell']",
+        ".toast",
+        "[class*='banner']"
+      ],
+      "dismissPopup": [
+        "a:has-text('Stay logged out')",
+        "button:has-text('Stay logged out')",
+        "a:has-text('Tetap keluar')",
+        "button:has-text('Tetap keluar')",
+        "button:has-text('Maybe later')",
+        "button:has-text('Nanti saja')",
+        "[role='dialog'] button[aria-label*='Close' i]",
+        "[role='dialog'] button[aria-label*='Tutup' i]"
+      ]
+    }
+  }
+}
